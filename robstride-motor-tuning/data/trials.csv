@@ -1,0 +1,19 @@
+use,graph,label,file,mode,target_rad,kp,kd,ki,t_ff,ramp_s,load_kg
+yes,ocm_kp,Kp = 1,ocm/OCM_ramp1_to6.00_kp1_kd1_ki0_tff1.8_load3kg.csv,OCM,6,1,1,0,1.8,1,3
+yes,ocm_kp,Kp = 20,ocm/OCM_ramp1_to6.00_kp20_kd1_ki0_tff1.8_load3kg.csv,OCM,6,20,1,0,1.8,1,3
+yes,ocm_kp,Kp = 100,ocm/OCM_ramp1_to6.00_kp100_kd1_ki0_tff1.8_load3kg.csv,OCM,6,100,1,0,1.8,1,3
+yes,ocm_kd,Kd = 0.01,ocm/OCM_ramp1_to6.00_kp20_kd0.01_ki0_tff1.8_load3kg.csv,OCM,6,20,0.01,0,1.8,1,3
+yes,ocm_kd,Kd = 1,ocm/OCM_ramp1_to6.00_kp20_kd1_ki0_tff1.8_load3kg.csv,OCM,6,20,1,0,1.8,1,3
+yes,ocm_kd,Kd = 15,ocm/OCM_ramp1_to6.00_kp20_kd15_ki0_tff1.8_load3kg.csv,OCM,6,20,15,0,1.8,1,3
+yes,ocm_tff,t_ff = 0,ocm/OCM_ramp1_to6.00_kp20_kd1_ki0_tff0_load3kg.csv,OCM,6,20,1,0,0,1,3
+yes,ocm_tff,t_ff = 10,ocm/OCM_ramp1_to6.00_kp20_kd1_ki0_tff10_load3kg.csv,OCM,6,20,1,0,10,1,3
+yes,ocm_tff,t_ff = 25,ocm/OCM_ramp1_to6.00_kp20_kd1_ki0_tff25_load3kg.csv,OCM,6,20,1,0,25,1,3
+yes,ocm_ramp,ramp = 0.25 s,ocm/OCM_ramp0.25_to6.00_kp20_kd1_ki0_tff1.8_load3kg.csv,OCM,6,20,1,0,1.8,0.25,3
+yes,ocm_ramp,ramp = 0.5 s,ocm/OCM_ramp0.5_to6.00_kp20_kd1_ki0_tff1.8_load3kg.csv,OCM,6,20,1,0,1.8,0.5,3
+yes,ocm_ramp,ramp = 1 s,ocm/OCM_ramp1_to6.00_kp20_kd1_ki0_tff1.8_load3kg.csv,OCM,6,20,1,0,1.8,1,3
+yes,csp_kp,Kp = 1,csp/CSP_step0_to6.00_kp1_kd1.5_ki0.02_tff0_load3kg.csv,CSP,6,1,1.5,0.02,0,0,3
+yes,csp_kp,Kp = 20,csp/CSP_step0_to6.00_kp20_kd1.5_ki0.02_tff0_load3kg.csv,CSP,6,20,1.5,0.02,0,0,3
+yes,csp_kp,Kp = 400,csp/CSP_step0_to6.00_kp400_kd1.5_ki0.02_tff0_load3kg.csv,CSP,6,400,1.5,0.02,0,0,3
+yes,csp_ki,Ki = 0,csp/CSP_step0_to6.00_kp20_kd1.5_ki0_tff0_load3kg.csv,CSP,6,20,1.5,0,0,0,3
+yes,csp_ki,Ki = 0.02,csp/CSP_step0_to6.00_kp20_kd1.5_ki0.02_tff0_load3kg.csv,CSP,6,20,1.5,0.02,0,0,3
+yes,csp_ki,Ki = 1,csp/CSP_step0_to6.00_kp20_kd1.5_ki1_tff0_load3kg.csv,CSP,6,20,1.5,1,0,0,3
