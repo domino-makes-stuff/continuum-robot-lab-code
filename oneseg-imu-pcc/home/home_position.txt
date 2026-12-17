@@ -1,0 +1,4 @@
+notes: home pose, encoders held at the angle they were already at
+motor_ids: 0x01, 0x02, 0x03
+abs_home_enc_rad: 0.00286167, 3.76484421, 0.03023833
+imu_quat_wxyz: 0.99835434, -0.00100987, -0.01171874, 0.05612717
